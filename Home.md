@@ -1,0 +1,1 @@
+Bitmap Masker was created for some one-off icon manipulation needed for a previous project. Updated to .Net 4.7 and added async /await for the progress indicator. Probably full of bugs, but may be useful. 
